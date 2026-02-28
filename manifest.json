@@ -1,0 +1,40 @@
+{
+  "name": "CS La Colombe - Espace Parent",
+  "short_name": "CS La Colombe",
+  "description": "Application de suivi scolaire avec notifications temps réel",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#3498db",
+  "theme_color": "#3498db",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "gcm_sender_id": "103953800507",
+  "gcm_user_visible_only": true,
+  "permissions": [
+    "notifications",
+    "background",
+    "periodic-background-sync"
+  ],
+  "categories": ["education", "productivity"]
+}
